@@ -81,6 +81,7 @@ Velunori is a set of independent plugins for the [Omarchy](https://omarchy.org) 
 | **update** (this repository) | A window for `omarchy update` with release notes and live progress |
 | [weather](https://github.com/velunori/weather) | Weather in the bar with a forecast panel |
 | [lockscreen](https://github.com/velunori/lockscreen) | Serene lock screen using Omarchy's session lock and authentication |
+| [plugins](https://github.com/Velunori/plugins) | Manage suite modules, installed plugins and the Omarchy Marketplace |
 
 ## License
 
